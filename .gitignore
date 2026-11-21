@@ -1,0 +1,9 @@
+# Ustawienia IDE (JetBrains)
+.idea/
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Logi
+*.log
