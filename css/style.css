@@ -24,3 +24,239 @@ header a {
     color: #15171C;
     text-decoration: none;
 }
+
+main {
+    padding: 48px 32px;
+    flex: 1;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F6F5F1;
+    color: #15171C;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 32px;
+    background-color: white;
+    border-bottom: 1px solid #E2E0D8;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+header a {
+    color: #15171C;
+    text-decoration: none;
+}
+
+header a:hover {
+    color: #2540D9;
+}
+
+nav a[aria-current="page"] {
+    color: #2540D9;
+    font-weight: bold;
+}
+
+a:focus-visible {
+    outline: 3px solid #15171C;
+    outline-offset: 4px;
+}
+
+main {
+    padding: 48px 32px;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin: 0 0 16px;
+}
+
+.przycisk {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #2540D9;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 200ms ease;
+}
+
+.przycisk:hover {
+    background-color: #1A2E9E;
+}
+
+.przycisk {
+    display: inline-block;
+    padding: 14px 28px;
+    background-color: #2540D9;
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 200ms ease;
+}
+
+.przycisk:hover {
+    background-color: #1A2E9E;
+}
+
+.przycisk:focus-visible {
+    outline: 3px solid #15171C;
+    outline-offset: 4px;
+}
+
+.lista-kart {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.karta {
+    background-color: white;
+    border: 1px solid #E2E0D8;
+    border-radius: 16px;
+    padding: 24px;
+    transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.karta h3 {
+    margin-top: 0;
+}
+
+.karta:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 24px rgba(21, 23, 28, 0.1);
+}
+
+#asystenci, #tabela {
+    margin-top: 56px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0 0 24px;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 8px;
+    background-color: #2540D9;
+    border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .karta,
+    .przycisk {
+        transition: none;
+    }
+
+    .karta:hover {
+        transform: none;
+    }
+}
+
+.tabela-obudowa {
+    overflow-x: auto;
+    background-color: white;
+    border: 1px solid #E2E0D8;
+    border-radius: 16px;
+    margin-bottom: 40px;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+th, td {
+    padding: 16px 20px;
+}
+
+thead th {
+    background-color: #EEF1FF;
+}
+
+tbody tr {
+    border-top: 1px solid #E2E0D8;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #FAFAF7;
+}
+
+.logo {
+    display: block;
+    margin-bottom: 16px;
+}
+
+section + section {
+    margin-top: 40px;
+}
+section + h1 {
+    margin-top: 40px;
+}
+
+.formularz {
+    max-width: 560px;
+}
+
+.btn-primary {
+    --bs-btn-bg: #2540D9;
+    --bs-btn-border-color: #2540D9;
+    --bs-btn-hover-bg: #1A2E9E;
+    --bs-btn-hover-border-color: #1A2E9E;
+    --bs-btn-active-bg: #1A2E9E;
+    --bs-btn-active-border-color: #1A2E9E;
+}
+
+footer {
+    background-color: #15171C;
+    color: #E8E8E3;
+    padding: 24px 32px;
+    font-size: 0.875rem;
+}
+
+footer p {
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 16px 20px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    main {
+        padding: 32px 20px;
+    }
+
+    h1 {
+        font-size: 2.25rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+    }
+}

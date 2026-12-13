@@ -12,10 +12,11 @@
 <header>
     <a href="index.html">AI Porównywarka</a>
     <nav aria-label="Menu główne">
-        <a href="index.html">Start</a>
+        <a href="index.html" aria-current="page">Start</a>
         <a href="./pages/chatgpt.html">ChatGPT</a>
         <a href="./pages/gemini.html">Gemini</a>
         <a href="./pages/claude.html">Claude</a>
+        <a href="./pages/porownanie.html">Porównanie</a>
         <a href="./pages/kontakt.html">Kontakt</a>
     </nav>
 </header>
@@ -25,29 +26,77 @@
     <section id="start">
         <h1>Najpopularniejsi asystenci AI w jednym miejscu</h1>
         <p>Porównanie ChatGPT, Gemini i Claude: kto je tworzy, jakie mają modele i do czego się nadają.</p>
-        <a href="./pages/porownanie.html">Zobacz porównanie</a>
+        <a class="przycisk" href="./pages/porownanie.html">Zobacz porównanie</a>
     </section>
 
     <section id="asystenci">
         <h2>Poznaj asystentów</h2>
 
-        <article>
-            <h3>ChatGPT</h3>
-            <p>OpenAI · modele GPT-5.x</p>
-            <p>Uniwersalny asystent do pisania, nauki i programowania.</p>
-        </article>
+        <div class="lista-kart">
+            <article class="karta">
+                <img class="logo" src="./assets/img/logos/chatgpt.svg" alt="Logo ChatGPT" width="48" height="48">
+                <h3>ChatGPT</h3>
+                <p>OpenAI · modele GPT-5.x</p>
+                <p>Uniwersalny asystent do pisania, nauki i programowania.</p>
+            </article>
 
-        <article>
-            <h3>Gemini</h3>
-            <p>Google · modele Gemini 3.x</p>
-            <p>Asystent zintegrowany z usługami Google.</p>
-        </article>
+            <article class="karta">
+                <img class="logo" src="./assets/img/logos/gemini.svg" alt="Logo Gemini" width="48" height="48">
+                <h3>Gemini</h3>
+                <p>Google · modele Gemini 3.x</p>
+                <p>Asystent zintegrowany z usługami Google.</p>
+            </article>
 
-        <article>
-            <h3>Claude</h3>
-            <p>Anthropic · modele Claude 5.x</p>
-            <p>Asystent ceniony za pisanie i pomoc w programowaniu.</p>
-        </article>
+            <article class="karta">
+                <img class="logo" src="./assets/img/logos/claude.svg" alt="Logo Claude" width="48" height="48">
+                <h3>Claude</h3>
+                <p>Anthropic · modele Claude 5.x</p>
+                <p>Asystent ceniony za pisanie i pomoc w programowaniu.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="tabela">
+        <h2>Krótkie porównanie w tabeli</h2>
+
+        <div class="tabela-obudowa">
+            <table aria-label="Porównanie ChatGPT, Gemini i Claude">
+                <thead>
+                <tr>
+                    <th scope="col">Cecha</th>
+                    <th scope="col">ChatGPT</th>
+                    <th scope="col">Gemini</th>
+                    <th scope="col">Claude</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <th scope="row">Firma</th>
+                    <td>OpenAI</td>
+                    <td>Google</td>
+                    <td>Anthropic</td>
+                </tr>
+                <tr>
+                    <th scope="row">Przykładowe modele</th>
+                    <td>GPT-5.x</td>
+                    <td>Gemini 3.x</td>
+                    <td>Claude 5.x</td>
+                </tr>
+                <tr>
+                    <th scope="row">Wersja darmowa</th>
+                    <td>Tak, z limitami</td>
+                    <td>Tak, z limitami</td>
+                    <td>Tak, z limitami</td>
+                </tr>
+                <tr>
+                    <th scope="row">Mocna strona</th>
+                    <td>Wszechstronność</td>
+                    <td>Integracja z usługami Google</td>
+                    <td>Pisanie i programowanie</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
     </section>
 
 </main>
