@@ -1,5 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap");
+
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Inter', Arial, sans-serif;
     background-color: #F6F5F1;
     color: #15171C;
 }
@@ -211,6 +213,7 @@ tbody tr:nth-child(even) {
 section + section {
     margin-top: 40px;
 }
+
 section + h1 {
     margin-top: 40px;
 }
@@ -237,6 +240,10 @@ footer {
 
 footer p {
     margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Space Grotesk', Arial, sans-serif;
 }
 
 @media (max-width: 600px) {
