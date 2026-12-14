@@ -109,6 +109,15 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
+.link-wiecej {
+    color: #2540D9;
+    text-decoration: none;
+}
+
+.link-wiecej:hover {
+    color: #1A2E9E;
+}
+
 /*karty*/
 .lista-kart {
     display: grid;
